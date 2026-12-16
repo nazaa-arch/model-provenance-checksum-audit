@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "model-provenance-checksum-audit"
+version = "0.1.0"
+description = "TRACE-Act-inspired client verifying SHA-256 checksums, licenses, and model cards before deploying external AI models."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Muhammad Naza Firmansyah" }
+]
+keywords = ["ai-governance", "provenance", "trace-act", "checksum", "model-card", "spdx"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Security",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.scripts]
+model-provenance = "model_provenance.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,17 @@
+{
+  "model_id": "acme/fin-embed-v2",
+  "version": "2.1.0",
+  "provider": "Acme Open AI Lab",
+  "source_repo": "https://huggingface.co/acme/fin-embed-v2",
+  "license": "Apache-2.0",
+  "release_date": "2026-11-15",
+  "model_card_path": "README.md",
+  "artifacts": [
+    {
+      "path": "model.safetensors",
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "format": "safetensors",
+      "required": true
+    }
+  ]
+}
