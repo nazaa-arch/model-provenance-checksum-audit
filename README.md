@@ -1,5 +1,7 @@
 # Model Provenance & Checksum Audit Client
 
+[![CI](https://github.com/nazaa-arch/model-provenance-checksum-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/model-provenance-checksum-audit/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 A **TRACE-Act-inspired** pre-deployment verification client that audits **SHA-256 weight checksums**, **SPDX licenses**, **serialization safety**, and **model card provenance disclosures** before external AI models are promoted into production environments.
 
 > Inspired by emerging AI transparency and provenance discussions such as the TRACE Act ([explainx.ai](https://explainx.ai/catch-up-on-ai/2026-12-10)), giving engineering and governance teams a deterministic, zero-dependency gate in CI/CD and an interactive Next.js audit UI.
