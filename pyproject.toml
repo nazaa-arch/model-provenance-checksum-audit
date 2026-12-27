@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "model-provenance-checksum-audit"
-version = "0.1.0"
+version = "1.0.0"
 description = "TRACE-Act-inspired client verifying SHA-256 checksums, licenses, and model cards before deploying external AI models."
 readme = "README.md"
 license = { text = "MIT" }
